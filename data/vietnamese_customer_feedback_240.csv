@@ -1,0 +1,241 @@
+﻿feedback_id,channel,case_type,comment_text,human_category,human_sentiment,human_urgency
+FB-001,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Màu sắc chuẩn đẹp như ảnh, nhưng mình đặt nhầm dòng máy nên xin phép đổi sang bản khác.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-002,Website,Câu chuẩn rõ ràng,Bên mình có xuất hóa đơn đỏ VAT cho đơn công ty không shop ạ?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-003,Shopee,Câu chuẩn rõ ràng,"Đơn giao thiếu mất 1 món phụ kiện, mình muốn hoàn tiền phần thiếu ạ.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-004,Website,Spam & Quảng cáo rác,"Nhận tăng like, follow, seeding bình luận Facebook giá rẻ uy tín ....",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-005,Facebook,Câu chuẩn rõ ràng,"Hàng lỗi nên mình đã bấm trả hàng, bao giờ tiền hoàn về ví vậy shop nhé shop?",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-006,Website,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Màu sắc chuẩn đẹp như ảnh, nhưng mình đặt nhầm dòng máy nên xin phép đổi sang bản khác.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-007,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Vải áo đẹp lắm shop ơi nhưng giao nhầm size mất rồi, hỗ trợ mình đổi size nhé ....",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-008,Zalo,Spam & Quảng cáo rác,"Nhận tăng like, follow, seeding bình luận Facebook giá rẻ uy tín mn ơi.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-009,Shopee,Teencode & Viết tắt,"sp nay dung cho ip 15 dc k b, bao hanh bnh thang ...",Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-010,Facebook,Mỉa mai / Khen đểu,"Chất lượng tuyệt hảo thật, vừa cắm điện 5 phút đã tắt ngóm luôn rồi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-011,Website,Teencode & Viết tắt,"ib gia sp nay vs shop oi, con sz M k mn ơi?",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-012,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Bình giữ nhiệt đẹp xỉu nhưng nắp bị nứt một đường nhỏ, hỗ trợ đổi nắp khác giúp mình ....",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-013,Shopee,Câu chuẩn rõ ràng,Đặt hôm nay thì khoảng mấy ngày nữa nhận được hàng ở Cầu Giấy ạ ạ?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-014,Shopee,Teencode & Viết tắt,"giao sai mau r shop oi, e dat den ma giao trang, doi lai dum e",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-015,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Pin dùng khá ổn nhưng sạc vào hơi nóng, shop kiểm tra giúp mình xem có đổi mới được không.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-016,Facebook,Câu chuẩn rõ ràng,Tai nghe này có kết nối được với laptop Windows và điện thoại không?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-017,Facebook,Spam & Quảng cáo rác,"Bán tài khoản ChatGPT Plus, Canva Pro giá sinh viên bảo hành full.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-018,Shopee,Câu chuẩn rõ ràng,Đã gửi hàng hoàn về kho từ 3 ngày trước mà chưa thấy shop xác nhận.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-019,Shopee,Câu chuẩn rõ ràng,"Chất lượng vượt mong đợi so với tầm giá, dùng rất ưng ý.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-020,Shopee,Câu chuẩn rõ ràng,"Nhân viên tư vấn nhiệt tình dễ thương, lần sau sẽ ủng hộ tiếp.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-021,Shopee,Teencode & Viết tắt,"hang loi r doi dc k shop, moi khui hop k len nguon",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-022,Shopee,Câu chuẩn rõ ràng,Combo 2 hộp có được miễn phí vận chuyển nội thành Hà Nội không ạ?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-023,Zalo,Mỉa mai / Khen đểu,"Đóng gói kỹ ghê luôn á, mở hộp ra thấy sản phẩm vỡ nát làm đôi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-024,Zalo,Spam & Quảng cáo rác,Vay tiền online giải ngân trong 5 phút không cần thế chấp liên hệ ngay.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-025,Facebook,Teencode & Viết tắt,"tai nghe bi re ben phai r shop oi, check tn gium ad ơi",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-026,Shopee,Câu chuẩn rõ ràng,"Hàng lỗi nên mình đã bấm trả hàng, bao giờ tiền hoàn về ví vậy shop ạ?",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-027,Website,Mỉa mai / Khen đểu,"Tuyệt vời quá ha, đặt từ tuần trước mà giờ vẫn chưa thấy mặt mũi đơn hàng đâu ....",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-028,Facebook,Mỉa mai / Khen đểu,"Chất lượng tuyệt hảo thật, vừa cắm điện 5 phút đã tắt ngóm luôn rồi ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-029,Website,Teencode & Viết tắt,"hang lom qua troi, dung 2 hom da hong r",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-030,Website,Câu chuẩn rõ ràng,Đã gửi hàng hoàn về kho từ 3 ngày trước mà chưa thấy shop xác nhận.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-031,Zalo,Teencode & Viết tắt,"hang loi r doi dc k shop, moi khui hop k len nguon",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-032,Zalo,Câu chuẩn rõ ràng,"Giao hàng cực nhanh, hôm qua đặt nay đã nhận được rồi, đóng gói chắc chắn.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-033,Shopee,Teencode & Viết tắt,"giao sai mau r shop oi, e dat den ma giao trang, doi lai dum e ad ơi",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-034,Website,Spam & Quảng cáo rác,"Bán tài khoản ChatGPT Plus, Canva Pro giá sinh viên bảo hành full ....",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-035,Website,Câu chuẩn rõ ràng,"Mình nhận hàng rồi nhưng máy bị sập nguồn liên tục, không bật lên được nha.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-036,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Vải áo đẹp lắm shop ơi nhưng giao nhầm size mất rồi, hỗ trợ mình đổi size nhé ....",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-037,Website,Teencode & Viết tắt,"giao sai mau r shop oi, e dat den ma giao trang, doi lai dum e",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-038,Facebook,Teencode & Viết tắt,"ib gia sp nay vs shop oi, con sz M k ...?",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-039,Facebook,Teencode & Viết tắt,"shop rep nhanh nhe, tu van co tam, se ung ho tiep",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-040,Website,Câu chuẩn rõ ràng,Hàng nhận được bị móp méo vỏ hộp và trầy xước hết mặt lưng nha.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-041,Shopee,Câu chuẩn rõ ràng,"Giao hàng cực nhanh, hôm qua đặt nay đã nhận được rồi, đóng gói chắc chắn nhé shop.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-042,Zalo,Spam & Quảng cáo rác,Vay tiền online giải ngân trong 5 phút không cần thế chấp liên hệ ngay mn ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-043,Facebook,Câu chuẩn rõ ràng,Sản phẩm này có bảo hành chính hãng mấy tháng vậy bạn!?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-044,Shopee,Câu chuẩn rõ ràng,"Áo mới giặt lần đầu đã bị phai màu loang lổ, chất lượng quá kém.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-045,Zalo,Câu chuẩn rõ ràng,"Mình nhận hàng rồi nhưng máy bị sập nguồn liên tục, không bật lên được.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-046,Facebook,Câu chuẩn rõ ràng,Mẫu bàn phím này có sẵn màu trắng không để mình đặt luôn?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-047,Website,Câu chuẩn rõ ràng,Ứng dụng báo lỗi thanh toán trừ tiền hai lần mà đơn vẫn chưa xác nhận nhé shop.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-048,Zalo,Câu chuẩn rõ ràng,Shop tư vấn giúp mình mẫu chuột không dây nào êm dùng ở thư viện nhé nhé shop.,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-049,Website,Câu chuẩn rõ ràng,"Mình nhận hàng rồi nhưng máy bị sập nguồn liên tục, không bật lên được.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-050,Zalo,Câu chuẩn rõ ràng,"Bàn phím gõ êm ru, đèn nền đẹp, đáng tiền lắm mọi người ạ.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-051,Facebook,Câu chuẩn rõ ràng,"Đặt hàng 5 ngày rồi mà đơn vẫn đứng yên ở kho, gọi hotline không ai nghe.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-052,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Tư vấn nhiệt tình nhưng giao hàng hơi chậm và hộp bị móp một góc ....,Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-053,Facebook,Câu chuẩn rõ ràng,Chính sách đổi trả trong 7 ngày của cửa hàng áp dụng như thế nào ạ?,Đổi trả & Hoàn tiền,Trung tính,Thấp
+FB-054,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Tư vấn nhiệt tình nhưng giao hàng hơi chậm và hộp bị móp một góc ....,Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-055,Shopee,Mỉa mai / Khen đểu,"Đóng gói kỹ ghê luôn á, mở hộp ra thấy sản phẩm vỡ nát làm đôi mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-056,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Tư vấn nhiệt tình nhưng giao hàng hơi chậm và hộp bị móp một góc mn ơi.,Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-057,Zalo,Câu chuẩn rõ ràng,"Quạt chạy được 10 phút thì nóng ran và có mùi khét, cực kỳ nguy hiểm.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-058,Facebook,Câu chuẩn rõ ràng,"Đặt hàng 5 ngày rồi mà đơn vẫn đứng yên ở kho, gọi hotline không ai nghe ạ.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-059,Shopee,Mỉa mai / Khen đểu,"Đúng là hàng cao cấp có khác, dùng đúng 1 ngày là hỏng nút nguồn.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-060,Shopee,Teencode & Viết tắt,"check tn giup e vs, e hoi gia bo sac nhanh 20w",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-061,Shopee,Câu chuẩn rõ ràng,Tai nghe này có kết nối được với laptop Windows và điện thoại không?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-062,Shopee,Teencode & Viết tắt,"sp nay dung cho ip 15 dc k b, bao hanh bnh thang ...",Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-063,Facebook,Câu chuẩn rõ ràng,Ứng dụng báo lỗi thanh toán trừ tiền hai lần mà đơn vẫn chưa xác nhận.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-064,Zalo,Câu chuẩn rõ ràng,"Shop giao nhầm màu đen sang màu trắng rồi, hỗ trợ mình đổi lại nhé nhé shop.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-065,Website,Câu chuẩn rõ ràng,"Đặt hàng 5 ngày rồi mà đơn vẫn đứng yên ở kho, gọi hotline không ai nghe nhé shop.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-066,Zalo,Câu chuẩn rõ ràng,Shop tư vấn giúp mình mẫu chuột không dây nào êm dùng ở thư viện nhé.,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-067,Website,Teencode & Viết tắt,"check tn giup e vs, e hoi gia bo sac nhanh 20w mn ơi",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-068,Facebook,Câu chuẩn rõ ràng,"Shop giao nhầm màu đen sang màu trắng rồi, hỗ trợ mình đổi lại nhé nhé shop.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-069,Website,Câu chuẩn rõ ràng,Tai nghe này có kết nối được với laptop Windows và điện thoại không ạ?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-070,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Giá hợp lý và ship nhanh, nhưng thiếu mất phiếu bảo hành trong hộp mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-071,Facebook,Teencode & Viết tắt,"giao hang cham vkl, cho ca tuan chua thay dau ...",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-072,Website,Teencode & Viết tắt,"ib gia sp nay vs shop oi, con sz M k?",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-073,Shopee,Câu chuẩn rõ ràng,"Mình mặc size L hơi chật, shop cho mình đổi sang size XL được không?",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-074,Website,Câu chuẩn rõ ràng,"Mình đặt nhầm phân loại, nhờ shop hướng dẫn thủ tục hoàn đơn đặt lại nha.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-075,Zalo,Câu chuẩn rõ ràng,Shop tư vấn giúp mình mẫu chuột không dây nào êm dùng ở thư viện nhé nha.,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-076,Zalo,Spam & Quảng cáo rác,Mở khóa học kiếm tiền MMO thu nhập thụ động nghìn đô mỗi tháng.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-077,Website,Câu chuẩn rõ ràng,"Áo mới giặt lần đầu đã bị phai màu loang lổ, chất lượng quá kém ạ.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-078,Website,Câu chuẩn rõ ràng,"Mình đặt nhầm phân loại, nhờ shop hướng dẫn thủ tục hoàn đơn đặt lại nha.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-079,Facebook,Câu chuẩn rõ ràng,Bên mình có xuất hóa đơn đỏ VAT cho đơn công ty không shop?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-080,Website,Mỉa mai / Khen đểu,"Chăm sóc khách hàng xuất sắc, gọi 10 cuộc tổng đài đều bận không ai nghe mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-081,Facebook,Spam & Quảng cáo rác,Mở khóa học kiếm tiền MMO thu nhập thụ động nghìn đô mỗi tháng.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-082,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Pin dùng khá ổn nhưng sạc vào hơi nóng, shop kiểm tra giúp mình xem có đổi mới được không ad ơi.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-083,Shopee,Câu chuẩn rõ ràng,"Mình mặc size L hơi chật, shop cho mình đổi sang size XL được không?",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-084,Zalo,Teencode & Viết tắt,"ship hn bn v shop, dat hnay mai nhan dc k",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-085,Facebook,Câu chuẩn rõ ràng,"Chất lượng vượt mong đợi so với tầm giá, dùng rất ưng ý nha.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-086,Facebook,Câu chuẩn rõ ràng,"Tai nghe bên trái bị rè nặng ngay khi vừa bóc hộp, rất thất vọng.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-087,Website,Câu chuẩn rõ ràng,Mẫu bàn phím này có sẵn màu trắng không để mình đặt luôn nha?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-088,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Tư vấn nhiệt tình nhưng giao hàng hơi chậm và hộp bị móp một góc ad ơi.,Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-089,Shopee,Spam & Quảng cáo rác,Mở khóa học kiếm tiền MMO thu nhập thụ động nghìn đô mỗi tháng ....,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-090,Website,Câu chuẩn rõ ràng,"Đơn giao thiếu mất 1 món phụ kiện, mình muốn hoàn tiền phần thiếu ạ nhé shop.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-091,Zalo,Mỉa mai / Khen đểu,"Đóng gói kỹ ghê luôn á, mở hộp ra thấy sản phẩm vỡ nát làm đôi ....",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-092,Facebook,Câu chuẩn rõ ràng,"Đơn giao thiếu mất 1 món phụ kiện, mình muốn hoàn tiền phần thiếu ạ ạ.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-093,Zalo,Mỉa mai / Khen đểu,"Shop nhiệt tình dễ sợ, giao sai màu xong bắt khách tự chịu phí ship đổi trả mn ơi.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-094,Facebook,Spam & Quảng cáo rác,Tuyển CTV bán hàng online tại nhà thu nhập 500k/ngày inbox zalo 09xx...,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-095,Website,Teencode & Viết tắt,"sp ok la lam nhe, ship nhanh dong goi can than 10d ...",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-096,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Chuột dùng rất thích, đóng gói đẹp, mỗi tội bị giao thiếu mất sợi cáp sạc.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-097,Website,Spam & Quảng cáo rác,Tuyển CTV bán hàng online tại nhà thu nhập 500k/ngày inbox zalo 09xx.. ad ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-098,Shopee,Câu chuẩn rõ ràng,"Mình nhận hàng rồi nhưng máy bị sập nguồn liên tục, không bật lên được.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-099,Facebook,Câu chuẩn rõ ràng,"Sản phẩm dùng rất mượt, pin trâu đúng như mô tả, 5 sao cho shop nhé shop!",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-100,Shopee,Câu chuẩn rõ ràng,Shop tư vấn giúp mình mẫu chuột không dây nào êm dùng ở thư viện nhé nhé shop.,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-101,Shopee,Teencode & Viết tắt,"shop rep nhanh nhe, tu van co tam, se ung ho tiep ...",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-102,Facebook,Spam & Quảng cáo rác,"Nhận tăng like, follow, seeding bình luận Facebook giá rẻ uy tín ad ơi.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-103,Zalo,Spam & Quảng cáo rác,Xả kho giày dép Quảng Châu giá chỉ từ 39k click link s.shopee.vn ngay ...!,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-104,Shopee,Câu chuẩn rõ ràng,Đặt hôm nay thì khoảng mấy ngày nữa nhận được hàng ở Cầu Giấy ạ?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-105,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Vải áo đẹp lắm shop ơi nhưng giao nhầm size mất rồi, hỗ trợ mình đổi size nhé ....",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-106,Zalo,Câu chuẩn rõ ràng,"Bàn phím gõ êm ru, đèn nền đẹp, đáng tiền lắm mọi người ạ nha.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-107,Zalo,Mỉa mai / Khen đểu,"Tuyệt vời quá ha, đặt từ tuần trước mà giờ vẫn chưa thấy mặt mũi đơn hàng đâu.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-108,Website,Teencode & Viết tắt,"hang dep xiu, gia re ma chat luong k che dc mn ơi",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-109,Zalo,Mỉa mai / Khen đểu,"Chất lượng tuyệt hảo thật, vừa cắm điện 5 phút đã tắt ngóm luôn rồi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-110,Facebook,Câu chuẩn rõ ràng,Cho mình hỏi áo khoác này giá bao nhiêu và còn size M không shop ạ?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-111,Zalo,Câu chuẩn rõ ràng,Chính sách đổi trả trong 7 ngày của cửa hàng áp dụng như thế nào ạ?,Đổi trả & Hoàn tiền,Trung tính,Thấp
+FB-112,Shopee,Mỉa mai / Khen đểu,"Shop nhiệt tình dễ sợ, giao sai màu xong bắt khách tự chịu phí ship đổi trả.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-113,Facebook,Teencode & Viết tắt,"ib gia sp nay vs shop oi, con sz M k ...?",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-114,Shopee,Câu chuẩn rõ ràng,"Tai nghe bên trái bị rè nặng ngay khi vừa bóc hộp, rất thất vọng nha.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-115,Website,Câu chuẩn rõ ràng,Hàng nhận được bị móp méo vỏ hộp và trầy xước hết mặt lưng nhé shop.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-116,Facebook,Câu chuẩn rõ ràng,Shipper giao sai địa chỉ mà thái độ nói chuyện cực kỳ khó chịu.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-117,Website,Câu chuẩn rõ ràng,"Nhân viên tư vấn nhiệt tình dễ thương, lần sau sẽ ủng hộ tiếp nhé shop.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-118,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Tư vấn nhiệt tình nhưng giao hàng hơi chậm và hộp bị móp một góc.,Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-119,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Chuột dùng rất thích, đóng gói đẹp, mỗi tội bị giao thiếu mất sợi cáp sạc.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-120,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Sản phẩm nhìn rất ưng mắt nhưng bấm hoàn tiền 2 ngày rồi chưa thấy phản hồi ad ơi.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-121,Shopee,Mỉa mai / Khen đểu,"Dịch vụ quá đỉnh, nhắn tin hỏi bảo hành từ sáng tới tối không buồn trả lời mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-122,Website,Câu chuẩn rõ ràng,Shipper giao sai địa chỉ mà thái độ nói chuyện cực kỳ khó chịu nhé shop.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-123,Zalo,Spam & Quảng cáo rác,Xả kho giày dép Quảng Châu giá chỉ từ 39k click link s.shopee.vn ngay!,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-124,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Giá hợp lý và ship nhanh, nhưng thiếu mất phiếu bảo hành trong hộp ....",Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-125,Website,Teencode & Viết tắt,"sp ok la lam nhe, ship nhanh dong goi can than 10d",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-126,Facebook,Câu chuẩn rõ ràng,Cho mình hỏi áo khoác này giá bao nhiêu và còn size M không shop?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-127,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Vải áo đẹp lắm shop ơi nhưng giao nhầm size mất rồi, hỗ trợ mình đổi size nhé.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-128,Website,Câu chuẩn rõ ràng,"Áo mới giặt lần đầu đã bị phai màu loang lổ, chất lượng quá kém.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-129,Shopee,Câu chuẩn rõ ràng,Bên mình có xuất hóa đơn đỏ VAT cho đơn công ty không shop?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-130,Facebook,Câu chuẩn rõ ràng,"Quạt chạy được 10 phút thì nóng ran và có mùi khét, cực kỳ nguy hiểm nha.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-131,Shopee,Câu chuẩn rõ ràng,"Sản phẩm dùng rất mượt, pin trâu đúng như mô tả, 5 sao cho shop!",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-132,Facebook,Câu chuẩn rõ ràng,"Giao hàng cực nhanh, hôm qua đặt nay đã nhận được rồi, đóng gói chắc chắn nha.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-133,Shopee,Câu chuẩn rõ ràng,"Quạt chạy được 10 phút thì nóng ran và có mùi khét, cực kỳ nguy hiểm.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-134,Shopee,Teencode & Viết tắt,"check tn giup e vs, e hoi gia bo sac nhanh 20w ...",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-135,Website,Teencode & Viết tắt,"tai nghe bi re ben phai r shop oi, check tn gium",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-136,Facebook,Câu chuẩn rõ ràng,Cho mình hỏi áo khoác này giá bao nhiêu và còn size M không shop!?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-137,Shopee,Câu chuẩn rõ ràng,"Mình đặt nhầm phân loại, nhờ shop hướng dẫn thủ tục hoàn đơn đặt lại ạ.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-138,Shopee,Mỉa mai / Khen đểu,"Đúng là hàng cao cấp có khác, dùng đúng 1 ngày là hỏng nút nguồn.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-139,Website,Câu chuẩn rõ ràng,"Shop giao nhầm màu đen sang màu trắng rồi, hỗ trợ mình đổi lại nhé.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-140,Facebook,Spam & Quảng cáo rác,Vay tiền online giải ngân trong 5 phút không cần thế chấp liên hệ ngay.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-141,Zalo,Câu chuẩn rõ ràng,Hàng nhận được bị móp méo vỏ hộp và trầy xước hết mặt lưng nha.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-142,Website,Mỉa mai / Khen đểu,"Đóng gói kỹ ghê luôn á, mở hộp ra thấy sản phẩm vỡ nát làm đôi ....",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-143,Shopee,Câu chuẩn rõ ràng,Đặt hôm nay thì khoảng mấy ngày nữa nhận được hàng ở Cầu Giấy ạ nha?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-144,Facebook,Câu chuẩn rõ ràng,"Tai nghe bên trái bị rè nặng ngay khi vừa bóc hộp, rất thất vọng ạ.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-145,Zalo,Câu chuẩn rõ ràng,Mẫu bàn phím này có sẵn màu trắng không để mình đặt luôn?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-146,Facebook,Câu chuẩn rõ ràng,"Mình đặt nhầm phân loại, nhờ shop hướng dẫn thủ tục hoàn đơn đặt lại.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-147,Facebook,Teencode & Viết tắt,"sp nay dung cho ip 15 dc k b, bao hanh bnh thang",Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-148,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Sản phẩm nhìn rất ưng mắt nhưng bấm hoàn tiền 2 ngày rồi chưa thấy phản hồi ....,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-149,Zalo,Spam & Quảng cáo rác,Tuyển CTV bán hàng online tại nhà thu nhập 500k/ngày inbox zalo 09xx...,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-150,Website,Câu chuẩn rõ ràng,"Áo mới giặt lần đầu đã bị phai màu loang lổ, chất lượng quá kém!.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-151,Shopee,Spam & Quảng cáo rác,"Nhận tăng like, follow, seeding bình luận Facebook giá rẻ uy tín.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-152,Zalo,Câu chuẩn rõ ràng,"Mình mặc size L hơi chật, shop cho mình đổi sang size XL được không ạ?",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-153,Zalo,Câu chuẩn rõ ràng,"Đơn giao thiếu mất 1 món phụ kiện, mình muốn hoàn tiền phần thiếu ạ.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-154,Website,Teencode & Viết tắt,"sp nay dung cho ip 15 dc k b, bao hanh bnh thang",Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-155,Website,Spam & Quảng cáo rác,Xả kho giày dép Quảng Châu giá chỉ từ 39k click link s.shopee.vn ngay ad ơi!,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-156,Website,Câu chuẩn rõ ràng,Bên mình có xuất hóa đơn đỏ VAT cho đơn công ty không shop?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-157,Zalo,Teencode & Viết tắt,"check tn giup e vs, e hoi gia bo sac nhanh 20w",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-158,Shopee,Teencode & Viết tắt,"sp ok la lam nhe, ship nhanh dong goi can than 10d ...",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-159,Website,Câu chuẩn rõ ràng,Ứng dụng báo lỗi thanh toán trừ tiền hai lần mà đơn vẫn chưa xác nhận.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-160,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Vải áo đẹp lắm shop ơi nhưng giao nhầm size mất rồi, hỗ trợ mình đổi size nhé ....",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-161,Shopee,Câu chuẩn rõ ràng,"Tai nghe bên trái bị rè nặng ngay khi vừa bóc hộp, rất thất vọng ạ.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-162,Facebook,Teencode & Viết tắt,"giao sai mau r shop oi, e dat den ma giao trang, doi lai dum e",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-163,Zalo,Mỉa mai / Khen đểu,"Chất lượng tuyệt hảo thật, vừa cắm điện 5 phút đã tắt ngóm luôn rồi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-164,Shopee,Câu chuẩn rõ ràng,Shipper giao sai địa chỉ mà thái độ nói chuyện cực kỳ khó chịu ạ.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-165,Shopee,Teencode & Viết tắt,"hang loi r doi dc k shop, moi khui hop k len nguon",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-166,Zalo,Teencode & Viết tắt,"hang loi r doi dc k shop, moi khui hop k len nguon",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-167,Shopee,Câu chuẩn rõ ràng,"Nhân viên tư vấn nhiệt tình dễ thương, lần sau sẽ ủng hộ tiếp nha.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-168,Website,Teencode & Viết tắt,tra hang r ma chua thay hoan tien v ad ad ơi,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-169,Website,Mỉa mai / Khen đểu,"Dịch vụ quá đỉnh, nhắn tin hỏi bảo hành từ sáng tới tối không buồn trả lời ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-170,Website,Spam & Quảng cáo rác,Mở khóa học kiếm tiền MMO thu nhập thụ động nghìn đô mỗi tháng mn ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-171,Zalo,Câu chuẩn rõ ràng,"Nhân viên tư vấn nhiệt tình dễ thương, lần sau sẽ ủng hộ tiếp nha.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-172,Facebook,Teencode & Viết tắt,"ship hn bn v shop, dat hnay mai nhan dc k ...",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-173,Shopee,Teencode & Viết tắt,"hang lom qua troi, dung 2 hom da hong r ad ơi",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-174,Website,Teencode & Viết tắt,"shop rep nhanh nhe, tu van co tam, se ung ho tiep",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-175,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Bình giữ nhiệt đẹp xỉu nhưng nắp bị nứt một đường nhỏ, hỗ trợ đổi nắp khác giúp mình.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-176,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Sản phẩm nhìn rất ưng mắt nhưng bấm hoàn tiền 2 ngày rồi chưa thấy phản hồi ad ơi.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-177,Facebook,Câu chuẩn rõ ràng,Combo 2 hộp có được miễn phí vận chuyển nội thành Hà Nội không!?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-178,Zalo,Spam & Quảng cáo rác,"Bán tài khoản ChatGPT Plus, Canva Pro giá sinh viên bảo hành full.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-179,Zalo,Câu chuẩn rõ ràng,Đặt hôm nay thì khoảng mấy ngày nữa nhận được hàng ở Cầu Giấy ạ?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-180,Shopee,Câu chuẩn rõ ràng,Mẫu bàn phím này có sẵn màu trắng không để mình đặt luôn nhé shop?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-181,Shopee,Teencode & Viết tắt,tra hang r ma chua thay hoan tien v ad mn ơi,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-182,Shopee,Câu chuẩn rõ ràng,Shipper giao sai địa chỉ mà thái độ nói chuyện cực kỳ khó chịu.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-183,Zalo,Teencode & Viết tắt,"giao hang cham vkl, cho ca tuan chua thay dau",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-184,Facebook,Teencode & Viết tắt,"tai nghe bi re ben phai r shop oi, check tn gium ...",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-185,Website,Mỉa mai / Khen đểu,"Tuyệt vời quá ha, đặt từ tuần trước mà giờ vẫn chưa thấy mặt mũi đơn hàng đâu ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-186,Zalo,Câu chuẩn rõ ràng,"Mình mặc size L hơi chật, shop cho mình đổi sang size XL được không nha?",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-187,Website,Câu chuẩn rõ ràng,Cho mình hỏi áo khoác này giá bao nhiêu và còn size M không shop nha?,Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-188,Website,Câu chuẩn rõ ràng,"Giao hàng cực nhanh, hôm qua đặt nay đã nhận được rồi, đóng gói chắc chắn nhé shop.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-189,Zalo,Câu chuẩn rõ ràng,"Bàn phím gõ êm ru, đèn nền đẹp, đáng tiền lắm mọi người ạ.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-190,Facebook,Câu chuẩn rõ ràng,Sản phẩm này có bảo hành chính hãng mấy tháng vậy bạn?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-191,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Màu sắc chuẩn đẹp như ảnh, nhưng mình đặt nhầm dòng máy nên xin phép đổi sang bản khác mn ơi.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-192,Facebook,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Pin dùng khá ổn nhưng sạc vào hơi nóng, shop kiểm tra giúp mình xem có đổi mới được không ad ơi.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-193,Zalo,Mỉa mai / Khen đểu,"Tuyệt vời quá ha, đặt từ tuần trước mà giờ vẫn chưa thấy mặt mũi đơn hàng đâu ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-194,Shopee,Mỉa mai / Khen đểu,"Shop nhiệt tình dễ sợ, giao sai màu xong bắt khách tự chịu phí ship đổi trả ad ơi.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-195,Shopee,Câu chuẩn rõ ràng,"Hàng lỗi nên mình đã bấm trả hàng, bao giờ tiền hoàn về ví vậy shop?",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-196,Shopee,Teencode & Viết tắt,"ship hn bn v shop, dat hnay mai nhan dc k mn ơi",Hỏi giá & Tư vấn,Trung tính,Trung bình
+FB-197,Shopee,Câu chuẩn rõ ràng,Ứng dụng báo lỗi thanh toán trừ tiền hai lần mà đơn vẫn chưa xác nhận ạ.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-198,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Bình giữ nhiệt đẹp xỉu nhưng nắp bị nứt một đường nhỏ, hỗ trợ đổi nắp khác giúp mình.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-199,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Pin dùng khá ổn nhưng sạc vào hơi nóng, shop kiểm tra giúp mình xem có đổi mới được không ad ơi.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-200,Zalo,Câu chuẩn rõ ràng,Chính sách đổi trả trong 7 ngày của cửa hàng áp dụng như thế nào!?,Đổi trả & Hoàn tiền,Trung tính,Thấp
+FB-201,Facebook,Teencode & Viết tắt,"hang dep xiu, gia re ma chat luong k che dc mn ơi",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-202,Website,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Giá hợp lý và ship nhanh, nhưng thiếu mất phiếu bảo hành trong hộp.",Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-203,Facebook,Câu chuẩn rõ ràng,Đã gửi hàng hoàn về kho từ 3 ngày trước mà chưa thấy shop xác nhận nhé shop.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-204,Facebook,Teencode & Viết tắt,tra hang r ma chua thay hoan tien v ad,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-205,Website,Câu chuẩn rõ ràng,"Hàng lỗi nên mình đã bấm trả hàng, bao giờ tiền hoàn về ví vậy shop?",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-206,Facebook,Mỉa mai / Khen đểu,"Chăm sóc khách hàng xuất sắc, gọi 10 cuộc tổng đài đều bận không ai nghe.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-207,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Chuột dùng rất thích, đóng gói đẹp, mỗi tội bị giao thiếu mất sợi cáp sạc.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-208,Website,Spam & Quảng cáo rác,Xả kho giày dép Quảng Châu giá chỉ từ 39k click link s.shopee.vn ngay!,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-209,Website,Câu chuẩn rõ ràng,Combo 2 hộp có được miễn phí vận chuyển nội thành Hà Nội không?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-210,Facebook,Câu chuẩn rõ ràng,Hàng nhận được bị móp méo vỏ hộp và trầy xước hết mặt lưng.,Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-211,Facebook,Câu chuẩn rõ ràng,Combo 2 hộp có được miễn phí vận chuyển nội thành Hà Nội không?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-212,Shopee,Câu chuẩn rõ ràng,"Đặt hàng 5 ngày rồi mà đơn vẫn đứng yên ở kho, gọi hotline không ai nghe.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-213,Shopee,Câu chuẩn rõ ràng,Đã gửi hàng hoàn về kho từ 3 ngày trước mà chưa thấy shop xác nhận.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-214,Shopee,Mỉa mai / Khen đểu,"Dịch vụ quá đỉnh, nhắn tin hỏi bảo hành từ sáng tới tối không buồn trả lời mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-215,Website,Câu chuẩn rõ ràng,Sản phẩm này có bảo hành chính hãng mấy tháng vậy bạn!?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-216,Facebook,Câu chuẩn rõ ràng,"Sản phẩm dùng rất mượt, pin trâu đúng như mô tả, 5 sao cho shop!",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-217,Zalo,Spam & Quảng cáo rác,"Bán tài khoản ChatGPT Plus, Canva Pro giá sinh viên bảo hành full ad ơi.",Spam & Quảng cáo rác,Trung tính,Thấp
+FB-218,Zalo,Câu chuẩn rõ ràng,Tai nghe này có kết nối được với laptop Windows và điện thoại không?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-219,Facebook,Mỉa mai / Khen đểu,"Dịch vụ quá đỉnh, nhắn tin hỏi bảo hành từ sáng tới tối không buồn trả lời.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-220,Facebook,Mỉa mai / Khen đểu,"Đúng là hàng cao cấp có khác, dùng đúng 1 ngày là hỏng nút nguồn mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-221,Zalo,Câu chuẩn rõ ràng,"Sản phẩm dùng rất mượt, pin trâu đúng như mô tả, 5 sao cho shop!",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-222,Zalo,Câu chuẩn rõ ràng,Sản phẩm này có bảo hành chính hãng mấy tháng vậy bạn ạ?,Hỏi giá & Tư vấn,Trung tính,Thấp
+FB-223,Website,Đa ý (Vừa khen vừa báo lỗi/đổi trả),Sản phẩm nhìn rất ưng mắt nhưng bấm hoàn tiền 2 ngày rồi chưa thấy phản hồi.,Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-224,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Bình giữ nhiệt đẹp xỉu nhưng nắp bị nứt một đường nhỏ, hỗ trợ đổi nắp khác giúp mình.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-225,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Giá hợp lý và ship nhanh, nhưng thiếu mất phiếu bảo hành trong hộp ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Trung bình
+FB-226,Facebook,Teencode & Viết tắt,"giao hang cham vkl, cho ca tuan chua thay dau",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-227,Facebook,Câu chuẩn rõ ràng,"Shop giao nhầm màu đen sang màu trắng rồi, hỗ trợ mình đổi lại nhé.",Đổi trả & Hoàn tiền,Tiêu cực,Cao
+FB-228,Shopee,Câu chuẩn rõ ràng,Chính sách đổi trả trong 7 ngày của cửa hàng áp dụng như thế nào?,Đổi trả & Hoàn tiền,Trung tính,Thấp
+FB-229,Zalo,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Màu sắc chuẩn đẹp như ảnh, nhưng mình đặt nhầm dòng máy nên xin phép đổi sang bản khác mn ơi.",Đổi trả & Hoàn tiền,Trung tính,Trung bình
+FB-230,Shopee,Câu chuẩn rõ ràng,"Quạt chạy được 10 phút thì nóng ran và có mùi khét, cực kỳ nguy hiểm nhé shop.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-231,Website,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Chuột dùng rất thích, đóng gói đẹp, mỗi tội bị giao thiếu mất sợi cáp sạc mn ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-232,Shopee,Spam & Quảng cáo rác,Tuyển CTV bán hàng online tại nhà thu nhập 500k/ngày inbox zalo 09xx.. mn ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-233,Zalo,Spam & Quảng cáo rác,Vay tiền online giải ngân trong 5 phút không cần thế chấp liên hệ ngay ad ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-234,Shopee,Mỉa mai / Khen đểu,"Chăm sóc khách hàng xuất sắc, gọi 10 cuộc tổng đài đều bận không ai nghe ad ơi.",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-235,Website,Teencode & Viết tắt,"hang dep xiu, gia re ma chat luong k che dc",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-236,Facebook,Teencode & Viết tắt,"hang lom qua troi, dung 2 hom da hong r mn ơi",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-237,Facebook,Câu chuẩn rõ ràng,"Chất lượng vượt mong đợi so với tầm giá, dùng rất ưng ý nhé shop.",Khen ngợi & Hài lòng,Tích cực,Thấp
+FB-238,Shopee,Đa ý (Vừa khen vừa báo lỗi/đổi trả),"Chuột dùng rất thích, đóng gói đẹp, mỗi tội bị giao thiếu mất sợi cáp sạc ....",Khiếu nại & Báo lỗi,Tiêu cực,Cao
+FB-239,Website,Spam & Quảng cáo rác,Tuyển CTV bán hàng online tại nhà thu nhập 500k/ngày inbox zalo 09xx.. ad ơi.,Spam & Quảng cáo rác,Trung tính,Thấp
+FB-240,Website,Teencode & Viết tắt,"ship hn bn v shop, dat hnay mai nhan dc k",Hỏi giá & Tư vấn,Trung tính,Trung bình
